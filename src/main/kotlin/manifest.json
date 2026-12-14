@@ -1,0 +1,14 @@
+{
+  "id": "core-bookmarks",
+  "name": "Bookmarks",
+  "description": "Open saved URLs on your default browser",
+  "settings": [
+    {
+      "type": "check",
+      "id": "copy",
+      "title": "Copy URLs",
+      "description": "Copy urls instead of opening them",
+      "value": false
+    }
+  ]
+}
